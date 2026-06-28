@@ -1,0 +1,14 @@
+# Core ML / time-series
+granite-tsfm[notebooks]==0.3.6
+torch==2.10.0
+transformers==4.57.6
+accelerate==1.14.0
+
+# Data & viz
+pandas==2.3.2
+numpy==2.3.1
+scikit-learn==1.7.0
+matplotlib==3.10.3
+
+# Model hub
+huggingface-hub==0.36.2

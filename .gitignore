@@ -1,0 +1,19 @@
+# Dataset (too large to commit — download from Kaggle)
+*.csv
+
+# Root-level plot outputs (moved to results/ by main.py)
+/*.png
+
+# Model checkpoints
+ttm-chocolate/
+*.bin
+*.safetensors
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.env
+
+# Jupyter artifacts
+.ipynb_checkpoints/
